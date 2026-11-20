@@ -29,6 +29,15 @@ system testing, and CI/CD automation.
 - 🚀 Turning everyday problems into working products
 - 🌱 Continuing to learn and explore open-source development
 
+## 🏅 Certifications
+
+<a href="https://www.credly.com/badges/3567ce2f-13d7-4c35-a0fe-0b48d5d79f75">
+  <img src="https://images.credly.com/size/680x680/images/f101c6ac-8a2d-4220-b381-70e3e6c364e3/blob" alt="Claude Certified Developer - Foundations badge issued by Anthropic" width="150" />
+</a>
+
+**Claude Certified Developer - Foundations (CCDV-F)**  
+Issued by Anthropic · [Verify credential](https://www.credly.com/badges/3567ce2f-13d7-4c35-a0fe-0b48d5d79f75)
+
 ## 🔧 Engineering Highlights
 
 - Developed an OpenBMC web GUI and set up build and test environments for server products.
