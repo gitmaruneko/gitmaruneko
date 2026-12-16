@@ -56,15 +56,6 @@ A reading log web app that looks up book details by ISBN using a phone camera, b
 
 ---
 
-### 📋 OurTodo [![ourtodo source code](https://img.shields.io/badge/Source_Code-7C3AED?style=flat-square&logo=github&logoColor=white)](https://github.com/gitmaruneko/ourtodo) [![ourtodo Interactive Demo](https://img.shields.io/badge/Interactive_Demo-9DFF00?style=flat-square)](https://gitmaruneko.github.io/ourtodo-demo/)
-
-**The Problem**  
-Tasks and requests shared in LINE groups can get buried in the conversation. There’s no single, consistent place to check what needs to be done.
-
-*The demo is a standalone preview; LINE login and multi-user synchronization are not available.*
-
----
-
 ### 🌱 YuBan [![yuban source code](https://img.shields.io/badge/Source_Code-7C3AED?style=flat-square&logo=github&logoColor=white)](https://github.com/gitmaruneko/yuban) [![yuban Website](https://img.shields.io/badge/Website-9DFF00?style=flat-square)](https://gitmaruneko.github.io/yuban/index.html#explore)
 
 **The Problem**  
