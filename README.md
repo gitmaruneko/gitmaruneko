@@ -47,6 +47,15 @@ Issued by Anthropic · [Verify credential](https://www.credly.com/badges/3567ce2
 
 ## 🚀 Featured Projects
 
+### 📚 Reading Passbook（閱讀存摺） [![reading-passbook source code](https://img.shields.io/badge/Source_Code-7C3AED?style=flat-square&logo=github&logoColor=white)](https://github.com/gitmaruneko/reading-passbook)
+
+**The Problem**  
+Keeping track of books, reading progress, and library borrowing can become scattered across notes and spreadsheets.
+
+A reading log web app that looks up book details by ISBN using a phone camera, barcode scanner, or manual entry. Track reading status, notes, book prices, and library books, with shared records across devices.
+
+---
+
 ### 📋 OurTodo [![ourtodo source code](https://img.shields.io/badge/Source_Code-7C3AED?style=flat-square&logo=github&logoColor=white)](https://github.com/gitmaruneko/ourtodo) [![ourtodo Interactive Demo](https://img.shields.io/badge/Interactive_Demo-9DFF00?style=flat-square)](https://gitmaruneko.github.io/ourtodo-demo/)
 
 **The Problem**  
