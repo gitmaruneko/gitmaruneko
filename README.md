@@ -47,19 +47,10 @@ Issued by Anthropic · [Verify credential](https://www.credly.com/badges/3567ce2
 
 ## 🚀 Featured Projects
 
-### 📚 Reading Passbook（閱讀存摺） [![reading-passbook source code](https://img.shields.io/badge/Source_Code-7C3AED?style=flat-square&logo=github&logoColor=white)](https://github.com/gitmaruneko/reading-passbook)
-
-**The Problem**  
-Keeping track of books, reading progress, and library borrowing can become scattered across notes and spreadsheets.
-
-A reading log web app that looks up book details by ISBN using a phone camera, barcode scanner, or manual entry. Track reading status, notes, book prices, and library books, with shared records across devices.
-
----
-
-### 🌱 YuBan [![yuban source code](https://img.shields.io/badge/Source_Code-7C3AED?style=flat-square&logo=github&logoColor=white)](https://github.com/gitmaruneko/yuban) [![yuban Website](https://img.shields.io/badge/Website-9DFF00?style=flat-square)](https://gitmaruneko.github.io/yuban/index.html#explore)
-
-**The Problem**  
-Parents often need resources to support raising their children, but finding trustworthy information in one easy-to-navigate place can be difficult.
+| Project | Description | Links |
+| --- | --- | --- |
+| 📚 **Reading Passbook（閱讀存摺）** | A reading log web app with ISBN lookup via phone camera, barcode scanner, or manual entry. Track reading progress, notes, book prices, and library books across devices. | [![Source Code](https://img.shields.io/badge/Source_Code-7C3AED?style=flat-square&logo=github&logoColor=white)](https://github.com/gitmaruneko/reading-passbook) |
+| 🌱 **YuBan** | A parenting resource website that brings trustworthy information together in one easy-to-navigate place. | [![Source Code](https://img.shields.io/badge/Source_Code-7C3AED?style=flat-square&logo=github&logoColor=white)](https://github.com/gitmaruneko/yuban)<br>[![Website](https://img.shields.io/badge/Website-9DFF00?style=flat-square)](https://gitmaruneko.github.io/yuban/index.html#explore) |
 
 ## 🤝 Development Approach
 
